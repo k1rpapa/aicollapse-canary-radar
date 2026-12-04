@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-03T20:52:23.834185+00:00",
+    "timestamp": "2026-12-04T10:31:23.012816+00:00",
     "status": "⚪ 【待機】有意なマクロシグナルなし",
     "config": {
         "TIER_0": [
@@ -51,383 +51,371 @@
         "UNG": {
             "name": "US Natural Gas Fund",
             "role": "天然ガス ETF",
-            "change": 4.61,
-            "vol_surge": 1.2
+            "change": 4.46,
+            "vol_surge": 1.22
         },
         "UNL": {
             "name": "US 12-Month NatGas",
             "role": "天然ガス ETF (期先)",
-            "change": 1.82,
-            "vol_surge": 0.46
+            "change": 1.71,
+            "vol_surge": 0.51
         },
         "EQT": {
             "name": "EQT Corp",
             "role": "天然ガス探鉱・生産",
-            "change": -2.85,
-            "vol_surge": 0.89
+            "change": -2.69,
+            "vol_surge": 1.26
         },
         "KMI": {
             "name": "Kinder Morgan",
             "role": "エネルギー・インフラ",
-            "change": -1.01,
-            "vol_surge": 0.59
+            "change": -1.16,
+            "vol_surge": 1.0
         },
         "OWL": {
             "name": "Blue Owl Capital",
             "role": "代替資産運用 (プライベート・クレジット)",
-            "change": 4.62,
-            "vol_surge": 1.28
+            "change": 4.67,
+            "vol_surge": 1.47
         },
         "BX": {
             "name": "Blackstone Inc.",
             "role": "代替資産運用",
-            "change": 1.03,
-            "vol_surge": 0.54
+            "change": 1.27,
+            "vol_surge": 0.82
         },
         "APO": {
             "name": "Apollo Global Mgmt",
             "role": "代替資産運用",
-            "change": 1.19,
-            "vol_surge": 0.53
+            "change": 1.21,
+            "vol_surge": 0.99
         },
         "CEG": {
             "name": "Constellation Energy",
             "role": "原子力・クリーンエネルギー",
-            "change": 0.84,
-            "vol_surge": 0.47
+            "change": 0.9,
+            "vol_surge": 0.64
         },
         "VRT": {
             "name": "Vertiv Holdings",
             "role": "データセンター冷却・電力管理",
-            "change": 1.56,
-            "vol_surge": 0.51
+            "change": 1.27,
+            "vol_surge": 0.68
         },
         "EQIX": {
             "name": "Equinix",
             "role": "データセンター REIT",
-            "change": 0.63,
-            "vol_surge": 0.66
+            "change": 0.66,
+            "vol_surge": 0.95
         },
         "ETN": {
             "name": "Eaton Corp",
             "role": "電力管理システム",
-            "change": 1.22,
-            "vol_surge": 0.47
+            "change": 1.11,
+            "vol_surge": 0.68
         },
         "NVDA": {
             "name": "NVIDIA",
             "role": "AI半導体・GPU",
-            "change": -0.8,
-            "vol_surge": 0.6
+            "change": -0.76,
+            "vol_surge": 0.68
         },
         "CRWV": {
             "name": "CoreWeave",
             "role": "GPUクラウドインフラ",
-            "change": 5.33,
-            "vol_surge": 0.63
+            "change": 4.82,
+            "vol_surge": 0.7
         },
         "NBIS": {
             "name": "Nebius Group",
             "role": "AIクラウドインフラ",
-            "change": 12.05,
-            "vol_surge": 0.74
+            "change": 12.25,
+            "vol_surge": 0.83
         },
         "ORCL": {
             "name": "Oracle",
             "role": "クラウドインフラ (OCI)",
-            "change": 0.36,
-            "vol_surge": 0.85
+            "change": 0.47,
+            "vol_surge": 0.98
         },
         "SMCI": {
             "name": "Super Micro Computer",
             "role": "AIサーバー・ラック",
-            "change": 1.47,
-            "vol_surge": 0.75
+            "change": 1.37,
+            "vol_surge": 0.83
         },
         "AMD": {
             "name": "AMD",
             "role": "AI半導体・GPU",
-            "change": 6.89,
-            "vol_surge": 0.56
+            "change": 7.14,
+            "vol_surge": 0.66
         },
         "ANET": {
             "name": "Arista Networks",
             "role": "AIネットワーク機器",
-            "change": 1.11,
-            "vol_surge": 0.81
+            "change": 1.14,
+            "vol_surge": 1.19
         },
         "AMZN": {
             "name": "Amazon (AWS)",
             "role": "ハイパースケーラー",
-            "change": -1.46,
-            "vol_surge": 0.58
-        },
-        "MSFT": {
-            "name": "Microsoft (Azure)",
-            "role": "ハイパースケーラー",
-            "change": -2.04,
-            "vol_surge": 0.55
+            "change": -1.41,
+            "vol_surge": 0.75
         },
         "GOOGL": {
             "name": "Alphabet (GCP)",
             "role": "ハイパースケーラー",
-            "change": -0.08,
-            "vol_surge": 0.4
+            "change": 0.03,
+            "vol_surge": 0.71
         },
         "META": {
             "name": "Meta",
             "role": "AI・メタバース",
-            "change": -2.79,
-            "vol_surge": 0.54
+            "change": -2.91,
+            "vol_surge": 0.72
         },
         "FCX": {
             "name": "Freeport-McMoRan (Copper)",
             "role": "銅鉱山",
-            "change": 1.57,
-            "vol_surge": 0.45
+            "change": 1.38,
+            "vol_surge": 0.58
         },
         "SCCO": {
             "name": "Southern Copper",
             "role": "銅鉱山",
-            "change": 1.16,
-            "vol_surge": 0.96
+            "change": 1.12,
+            "vol_surge": 1.44
         },
         "USO": {
             "name": "US Oil Fund (WTI)",
             "role": "原油 ETF",
-            "change": -3.62,
-            "vol_surge": 0.73
+            "change": -3.63,
+            "vol_surge": 0.82
         },
         "CCJ": {
             "name": "Cameco (Uranium)",
             "role": "ウラン鉱山",
-            "change": 1.22,
-            "vol_surge": 0.55
+            "change": 1.26,
+            "vol_surge": 0.74
         },
         "NOW": {
             "name": "ServiceNow",
             "role": "エンタープライズ SaaS",
-            "change": -2.75,
-            "vol_surge": 1.39
+            "change": -2.54,
+            "vol_surge": 1.71
         },
         "CRM": {
             "name": "Salesforce",
             "role": "エンタープライズ SaaS",
-            "change": -5.58,
-            "vol_surge": 2.47
+            "change": -4.93,
+            "vol_surge": 2.75
         },
         "WDAY": {
             "name": "Workday",
             "role": "エンタープライズ SaaS",
-            "change": -3.58,
-            "vol_surge": 0.81
+            "change": -3.18,
+            "vol_surge": 1.01
         },
         "SAP": {
             "name": "SAP",
             "role": "エンタープライズ SaaS",
             "change": -1.58,
-            "vol_surge": 0.68
+            "vol_surge": 0.77
         }
     },
     "layers": {
-        "TIER_0": 0.64,
-        "TIER_0_5": 2.28,
-        "TIER_1": 1.06,
+        "TIER_0": 0.58,
+        "TIER_0_5": 2.39,
+        "TIER_1": 0.99,
         "TIER_1_5": 3.77,
-        "TIER_2": -1.59,
-        "TIER_3": 0.08,
-        "TIER_4": -3.37
+        "TIER_2": -1.43,
+        "TIER_3": 0.03,
+        "TIER_4": -3.06
     },
     "weekly_details": {
         "UNG": {
             "name": "US Natural Gas Fund",
             "role": "天然ガス ETF",
-            "change": 4.92,
-            "vol_surge": 1.2
+            "change": 4.78,
+            "vol_surge": 1.22
         },
         "UNL": {
             "name": "US 12-Month NatGas",
             "role": "天然ガス ETF (期先)",
-            "change": 1.63,
-            "vol_surge": 0.46
+            "change": 1.52,
+            "vol_surge": 0.51
         },
         "EQT": {
             "name": "EQT Corp",
             "role": "天然ガス探鉱・生産",
-            "change": -1.07,
-            "vol_surge": 0.89
+            "change": -0.91,
+            "vol_surge": 1.26
         },
         "KMI": {
             "name": "Kinder Morgan",
             "role": "エネルギー・インフラ",
-            "change": 3.4,
-            "vol_surge": 0.59
+            "change": 3.24,
+            "vol_surge": 1.0
         },
         "OWL": {
             "name": "Blue Owl Capital",
             "role": "代替資産運用 (プライベート・クレジット)",
-            "change": 7.63,
-            "vol_surge": 1.28
+            "change": 7.68,
+            "vol_surge": 1.47
         },
         "BX": {
             "name": "Blackstone Inc.",
             "role": "代替資産運用",
-            "change": 1.47,
-            "vol_surge": 0.54
+            "change": 1.71,
+            "vol_surge": 0.82
         },
         "APO": {
             "name": "Apollo Global Mgmt",
             "role": "代替資産運用",
-            "change": 1.04,
-            "vol_surge": 0.53
+            "change": 1.07,
+            "vol_surge": 0.99
         },
         "CEG": {
             "name": "Constellation Energy",
             "role": "原子力・クリーンエネルギー",
-            "change": 10.6,
-            "vol_surge": 0.47
+            "change": 10.67,
+            "vol_surge": 0.64
         },
         "VRT": {
             "name": "Vertiv Holdings",
             "role": "データセンター冷却・電力管理",
-            "change": 15.34,
-            "vol_surge": 0.51
+            "change": 15.01,
+            "vol_surge": 0.68
         },
         "EQIX": {
             "name": "Equinix",
             "role": "データセンター REIT",
-            "change": 3.21,
-            "vol_surge": 0.66
+            "change": 3.25,
+            "vol_surge": 0.95
         },
         "ETN": {
             "name": "Eaton Corp",
             "role": "電力管理システム",
-            "change": 9.35,
-            "vol_surge": 0.47
+            "change": 9.23,
+            "vol_surge": 0.68
         },
         "NVDA": {
             "name": "NVIDIA",
             "role": "AI半導体・GPU",
-            "change": 0.17,
-            "vol_surge": 0.6
+            "change": 0.21,
+            "vol_surge": 0.68
         },
         "CRWV": {
             "name": "CoreWeave",
             "role": "GPUクラウドインフラ",
-            "change": 24.33,
-            "vol_surge": 0.63
+            "change": 23.71,
+            "vol_surge": 0.7
         },
         "NBIS": {
             "name": "Nebius Group",
             "role": "AIクラウドインフラ",
-            "change": 28.16,
-            "vol_surge": 0.74
+            "change": 28.38,
+            "vol_surge": 0.83
         },
         "ORCL": {
             "name": "Oracle",
             "role": "クラウドインフラ (OCI)",
-            "change": 0.42,
-            "vol_surge": 0.85
+            "change": 0.52,
+            "vol_surge": 0.98
         },
         "SMCI": {
             "name": "Super Micro Computer",
             "role": "AIサーバー・ラック",
-            "change": 9.24,
-            "vol_surge": 0.75
+            "change": 9.13,
+            "vol_surge": 0.83
         },
         "AMD": {
             "name": "AMD",
             "role": "AI半導体・GPU",
-            "change": 15.25,
-            "vol_surge": 0.56
+            "change": 15.52,
+            "vol_surge": 0.66
         },
         "ANET": {
             "name": "Arista Networks",
             "role": "AIネットワーク機器",
-            "change": 15.08,
-            "vol_surge": 0.81
+            "change": 15.12,
+            "vol_surge": 1.19
         },
         "AMZN": {
             "name": "Amazon (AWS)",
             "role": "ハイパースケーラー",
-            "change": 1.77,
-            "vol_surge": 0.58
-        },
-        "MSFT": {
-            "name": "Microsoft (Azure)",
-            "role": "ハイパースケーラー",
-            "change": -5.28,
-            "vol_surge": 0.55
+            "change": 1.83,
+            "vol_surge": 0.75
         },
         "GOOGL": {
             "name": "Alphabet (GCP)",
             "role": "ハイパースケーラー",
-            "change": 5.98,
-            "vol_surge": 0.4
+            "change": 6.09,
+            "vol_surge": 0.71
         },
         "META": {
             "name": "Meta",
             "role": "AI・メタバース",
-            "change": -0.11,
-            "vol_surge": 0.54
+            "change": -0.23,
+            "vol_surge": 0.72
         },
         "FCX": {
             "name": "Freeport-McMoRan (Copper)",
             "role": "銅鉱山",
-            "change": 6.21,
-            "vol_surge": 0.45
+            "change": 6.01,
+            "vol_surge": 0.58
         },
         "SCCO": {
             "name": "Southern Copper",
             "role": "銅鉱山",
-            "change": 3.67,
-            "vol_surge": 0.96
+            "change": 3.63,
+            "vol_surge": 1.44
         },
         "USO": {
             "name": "US Oil Fund (WTI)",
             "role": "原油 ETF",
-            "change": 1.76,
-            "vol_surge": 0.73
+            "change": 1.75,
+            "vol_surge": 0.82
         },
         "CCJ": {
             "name": "Cameco (Uranium)",
             "role": "ウラン鉱山",
-            "change": 6.64,
-            "vol_surge": 0.55
+            "change": 6.69,
+            "vol_surge": 0.74
         },
         "NOW": {
             "name": "ServiceNow",
             "role": "エンタープライズ SaaS",
-            "change": -5.65,
-            "vol_surge": 1.39
+            "change": -5.44,
+            "vol_surge": 1.71
         },
         "CRM": {
             "name": "Salesforce",
             "role": "エンタープライズ SaaS",
-            "change": -8.36,
-            "vol_surge": 2.47
+            "change": -7.73,
+            "vol_surge": 2.75
         },
         "WDAY": {
             "name": "Workday",
             "role": "エンタープライズ SaaS",
-            "change": -6.64,
-            "vol_surge": 0.81
+            "change": -6.26,
+            "vol_surge": 1.01
         },
         "SAP": {
             "name": "SAP",
             "role": "エンタープライズ SaaS",
             "change": -5.36,
-            "vol_surge": 0.68
+            "vol_surge": 0.77
         }
     },
     "weekly_layers": {
-        "TIER_0": 2.22,
-        "TIER_0_5": 3.38,
-        "TIER_1": 9.63,
-        "TIER_1_5": 13.24,
-        "TIER_2": 0.59,
-        "TIER_3": 4.57,
-        "TIER_4": -6.5
+        "TIER_0": 2.16,
+        "TIER_0_5": 3.49,
+        "TIER_1": 9.54,
+        "TIER_1_5": 13.23,
+        "TIER_2": 2.57,
+        "TIER_3": 4.52,
+        "TIER_4": -6.2
     },
     "bedrock": {
         "dates": [
@@ -679,7 +667,7 @@
             0.557
         ],
         "current_ratio": 0.559,
-        "ratio_change": 0.17
+        "ratio_change": 0.25
     },
     "weekly_bedrock": {
         "dates": [
@@ -931,7 +919,7 @@
             0.557
         ],
         "current_ratio": 0.559,
-        "ratio_change": 3.81
+        "ratio_change": 3.89
     },
     "credit_heartbeat": {
         "dates": [
@@ -1183,7 +1171,7 @@
             0.923
         ],
         "current_ratio": 0.956,
-        "ratio_change": -0.07
+        "ratio_change": -0.09
     },
     "weekly_credit_heartbeat": {
         "dates": [
@@ -1435,17 +1423,16 @@
             0.923
         ],
         "current_ratio": 0.956,
-        "ratio_change": 1.39
+        "ratio_change": 1.38
     },
     "financial_forward_curve": {
         "near_month_ticker": "NG=F (Front Month)",
-        "near_month_price": 3.697,
+        "near_month_price": 3.652,
         "far_month_ticker": "NGZ27.NYM (Dec 2027)",
-        "far_month_price": 3.904,
-        "spread_delta": 0.207,
+        "far_month_price": 3.905,
+        "spread_delta": 0.253,
         "signal": "✅ 【正常】コンタンゴ（順ざや維持・規律ある休符）",
         "dates": [
-            "2026-09-10",
             "2026-09-11",
             "2026-09-14",
             "2026-09-15",
@@ -1504,10 +1491,10 @@
             "2026-11-30",
             "2026-12-01",
             "2026-12-02",
-            "2026-12-03"
+            "2026-12-03",
+            "2026-12-04"
         ],
         "near_prices": [
-            2.834,
             2.831,
             2.896,
             2.919,
@@ -1566,10 +1553,10 @@
             3.383,
             3.485,
             3.552,
-            3.697
+            3.659,
+            3.652
         ],
         "far_prices": [
-            4.191,
             4.209,
             4.208,
             4.219,
@@ -1628,10 +1615,10 @@
             3.886,
             3.855,
             3.872,
-            3.904
+            3.887,
+            3.905
         ],
         "spreads": [
-            1.357,
             1.378,
             1.312,
             1.3,
@@ -1690,7 +1677,8 @@
             0.503,
             0.37,
             0.32,
-            0.207
+            0.228,
+            0.253
         ]
     },
     "grid_physical_data": {
@@ -3504,7 +3492,7 @@
             2266018.0,
             2382388.0,
             2394077.0,
-            null,
+            2322290.0,
             null,
             null,
             null,
@@ -3535,15 +3523,15 @@
             null
         ],
         "today_grid_summary": {
-            "date": "12-02",
-            "current_demand": 2394077.0,
-            "historical_avg": 2293473.2,
-            "historical_max": 2574650.0,
-            "historical_min": 1980914.0
+            "date": "12-03",
+            "current_demand": 2322290.0,
+            "historical_avg": 2241646.8,
+            "historical_max": 2581533.0,
+            "historical_min": 1958894.0
         }
     },
-    "insight": "相棒、今日の市場はまるでデューク・エリントンのビッグバンドのように、静寂と不協和音が交錯するスリリングなセッションだったな。ペーパーの幻影を剥ぎ取り、いつものように「物理レイヤー」からこの不条理な相場をハントしていこう。\n\n以下が本日のマクロスタックトレースだ。\n\n---\n\n### 1. 【本日のマクロスタックトレース】\n* **物理レイヤー（電力需要）:** \n  本日（12-02）の `current_demand` は **2,394,077.0 MW**。これに対し `historical_avg` は **2,293,473.2 MW** だ。基準値を明確に上回っており、ルール通り**「ベースロードの異常増」**を確認。データセンターとAIインフラが貪る電力が、物理的限界のグリッドを容赦なく圧迫し続けている。\n* **フォワードカーブとコンフリューエンス:**\n  先物カーブは `NG=F` が3.697、期先の `NGZ27.NYM` が3.904。スプレッドは **0.207** でコンタンゴ（順ざや）を維持している。しかし、特筆すべきはエンタープライズSaaSセクター（CRM -5.58%, NOW -2.75%）のボラティリティ急拡大と、AIクラウド（NBIS +12.05%, AMD +6.89%）の暴力的なまでのモメンタムの乖離だ。\n* **ジャズ的解釈:**\n  今の市場は、低音部で唸るエネルギー・インフラが「一定の休符（コンタンゴの規律）」を保ちつつ、高音部ではAI特需の不協和音（ポリリズム）が暴走しているアンサンブルだ。単一のインジケーターでは耳を塞ぎたくなるノイズだが、構造的な需給の交点（コンフリューエンス）を見れば、メロディの行方は一目瞭然だな。\n\n### 2. 【監視グリッドの特異点】\n* **エネルギー・インフラと「物理」の乖離:**\n  天然ガスETF（UNG）が +4.61% と急騰する一方で、探鉱・生産のEQTやインフラのKMIは軟調。このねじれは、ペーパーマネーがまだ物理的制約の本質に追いついていない証拠だ。\n* **SaaSの自壊とAIインフラの狂騒:**\n  Salesforce（CRM）のボラティリティ急拡大（vol_surge: 2.47）を伴う暴落は、ソフトウェア層でのマネーの巻き戻しを示唆している。行き場を失った流動性は、そのまま物理的なGPUクラウド（CRWV +5.33%, NBIS +12.05%）と、それを支える電力・冷却（VRT, CEG）の特異点へと流れ込んでいる。\n\n### 3. 【司令官への進言】\n相棒、ここで軽率なロングやショートのソロモン（独奏）を奏でる場面じゃない。ジャズメンが最高のタイミングで音を止めるように、今は**「規律ある休符」**を貫くときだ。\n\nしかし、仕込みの準備は怠るな。\n1. **エネルギーの押し目買い準備:** `NG=F` のコンタンゴ収縮局面、および物理送電網を支えるインフラ・原子力関連の押し目を、分割でハントするための指値をグリッドに仕掛ける。\n2. **ソフトウェアのショートヘッジ:** SaaSセクターの構造的空洞化（実需の剥落）を狙ったプットのオプション・ストラクチャーを構築し、AIバブルの逆サイドを固める。\n\n準備はいいか、相棒？ 次のビートが鳴る瞬間を、冷徹に待とう。",
-    "insight_hash": "92c5733ac32007d60faaea6910633de9",
-    "weekly_insight": "相棒、今週の市場という巨大なジャズバンドは、譜面に目を凝らすまでもなく、重厚な低音が物理世界の床板を震わせるアンサンブルを奏でている。\nノイズを削ぎ落とし、冷徹にその血流を解剖しよう。\n\n---\n\n### 【今週のマクロ・レジームシフト】\nステータスは「待機」だが、これは静寂ではない。ビッグバンドがひとたび息を合わせ、次のソロへ移行する直前の**「規律ある休符（Rest）」**だ。\n\n金融幻影（ペーパー）の領域、特にエンタープライズSaaS（CRM -8.36%、WDAY -6.64%など）の群れからは、資金が盛大に音を立てて抜け落ちている。彼らはコードの書き換えだけで無限の価値を生むという甘美な幻想の天井を割った。\n一方で、資金の血流はどこへ還流しているか？ 答えは一目瞭然だ。**「物理的インフラストラクチャーの極限」**である。送電網の限界、データセンターの冷却、そしてAIクラウドの実物理基盤へ、資本という名の重戦車が雪崩れ込んでいる。\n\n---\n\n### 【週間監視グリッドの特異点と資金流出入】\n今回のグリッドで観測された特異点は、物理のボトルネックに直結するセクターの圧倒的な爆発力だ。\n\n1. **物理・電力の急所（TIER 1.5 & TIER 2）**\n   - **Vertiv (VRT +15.34%)**、**Eaton (ETN +9.35%)**、そして**Constellation Energy (CEG +10.6%)**。\n   - AIという名の怪物がどれだけコードを叩こうとも、それを冷やす冷却水と、焼き切れない送電網がなければただの鉄くずだ。ペーパーマネーが焼き払われる傍らで、実物理のハードウェアを握る者たちだけに資金が集中している。\n2. **AIクラウドの実戦部隊（CRWV +24.33%、NBIS +28.16%）**\n   - 半導体（NVDA）の小動きという微小なノイズをよそに、GPUクラウドインフラを直に提供するプレイヤーが狂乱のラリーを見せた。GPUという「物理演算の銃弾」を誰が前線に供給しているか、市場の目はそこを正確に捉えている。\n3. **コモディティの底流（天然ガス・銅・ウラン）**\n   - 天然ガス（UNG +4.92%）とコンタンゴの曲率は、冬の冷気とデータセンターの底知れぬ電力需要が「今そこにある物理的危機」であることを物語る。また、**Freeport (FCX +6.21%)**や**Cameco (CCJ +6.64%)**の堅調さは、電線を這い、原子炉を燃やす「素材」の絶対的な不足を予見している。\n\n---\n\n### 【来週に向けた司令官への進言】\n\n相棒、指揮棒を振るう準備をしろ。来週の戦略は以下の3点に絞る。\n\n1. **SaaSのショートは「トーン」を確かめてからにせよ**\n   SaaSセクターの崩落は美しいが、今はただの売りではなく、流動性の枯渇による偶発的なノイズが含まれている。深追いして休符の罠に嵌まるな。\n2. **物理の盟友（電力・冷却・核燃料）へのポジション堅持**\n   CEG、VRT、ETN、CCJといった物理インフラの血流に乗ったポジションは、いかなる短期の揺らぎがあっても手放すな。彼らはこれからのマクロ環境における「リズム隊」であり、ポートフォリオの重心だ。\n3. **天然ガスのカーブ（先物構造）を睨み続けろ**\n   フロントと先のスプレッドがさらに収縮、あるいは逆転する瞬間が訪れた時、それはエネルギー市場における爆発的なソロ（トレンドの加速）の合図となる。\n\n今は焦るな、相棒。市場が次のコードを鳴らすまで、静かにコーヒーでも飲んでスコープを覗いていよう。準備はいいか？",
-    "weekly_insight_hash": "ae8bb00437e28fa7ba49feeebe95f7f4"
+    "insight": "相棒、耳を澄ませ。市場という巨大なビッグバンドが奏でる「休符（レスト）」の意味を解読する時間だ。\n\n---\n\n### 【本日のマクロスタックトレース】\n現在のマクロ環境は、ペーパー（金融幻影）の喧騒がピタリと止み、緊密なコンフリューエンス（高密度合流地帯）を形成している。\n各レイヤーのスコア（TIER_0: 0.58, TIER_0_5: 2.39, TIER_1: 0.99, TIER_1_5: 3.77, TIER_2: -1.43, TIER_3: 0.03, TIER_4: -3.06）が示す通り、ミドル・セクション（TIER_1_5）が強烈なリズムを刻む一方で、ディフェンシブやリスクオフのレイヤーは冷徹に沈黙を守っている。\n金融先物が描くフォワードカーブは、フロント月（`NG=F`）が3.652、期先（`NGZ27.NYM`）が3.905、スプレッドデルタが0.253。これは極めて健康的な「コンタンゴ（順ざや維持・規律ある休符）」のアンサンブルだ。無駄なノイズが削ぎ落とされ、次のインパルスに向けた完璧なタクトの振り下ろしを待っている状態にある。\n\n### 【監視グリッドの特異点】\n物理レイヤーの絶対データを確認する。\n- `today_grid_summary.current_demand`: 2,322,290.0\n- `today_grid_summary.historical_avg`: 2,241,646.8\n\n現在需要は歴史的平均を明確に上回っており、我がルールの定義に従えば、これは**「ベースロードの異常増」**に他ならない。AIインフラの拡張、GPUクラウド（`NBIS` +12.25%、`CRWV` +4.82%）の爆発的な稼働が、送電網の物理的限界へ直接負荷をかけている証左だ。\n金融市場ではSaaSセクター（`CRM` -4.93%、`WDAY` -3.18%）のボラティリティが跳ね上がり、ペーパーの幻想にしがみついた弱者が次々と振り落とされている。だが、我々が見るべきは画面の数字ではない。冷徹に送電網へ流れる電流のうねり、そしてエネルギーの物理的ボトルネックだ。\n\n### 【司令官への進言】\n相棒、今の相場は「待機」の美学が奏でるジャズのソロパートだ。無理にポジションを刻む必要はない。規律ある休符を守り抜け。\nただし、牙を研ぐ準備は怠るな。「ベースロードの異常増」が示す通り、物理的な電力需要の壁は確実に迫っている。天然ガスおよび電力インフラ周りのコンフリューエンスが極限に達した瞬間、一撃で市場の喉元をハントする。\n今は息を潜め、次のビートを待て。準備はいいか、相棒？",
+    "insight_hash": "9a6eed477a929f19179426b519e112bc",
+    "weekly_insight": "相棒、耳を貸してくれ。市場という巨大なオーケストラが奏でるノイズを削ぎ落とし、今週の物理構造と資金の血流を冷徹に解剖する。\n\n### 1. 【今週のマクロ・レジームシフト】\n今週の市場は、ペーパーマネーの幻想的な利下げ期待や指数的ノイズを完全に沈黙させ、**「物理的インフラの限界」という残酷なまでの現実を叩きつけるアンサンブル**を奏でた。\nジャズに例えるならば、これまで狂ったように高速フレーズを刻んでいたモダン・ジャズのピアノトリオが突如として演奏を止め、ベースの重低音と不気味なほどの「休符（規律ある様子見）」が支配した瞬間だ。\nベッドロック比率は0.559へと切り上がり、クレジット・ハートビートも0.956で底堅く鼓動している。「有意なシグナルなし」というステータスは、無風を意味しない。むしろ、**来るべき次なる物理的ボトルネックの爆発に向けた、静けさに満ちた調律の期間**なのだ。\n\n### 2. 【週間監視グリッドの特異点と資金流出入】\n資金の血流は、金融セクターや概念的なSaaS（NOW -5.44%、CRM -7.73%、WDAY -6.26%）という「ペーパーの幻影」の血管から劇的に抜け落ち、**電力・送電網・物理冷却という泥臭いインフラの心臓部**へと激しく還流した。\n\n*   **電力・冷却・AIインフラの狂騒曲:**\n    Vertiv (VRT +15.01%)、Eaton (ETN +9.23%)、Constellation Energy (CEG +10.67%)、そしてAIクラウドのCoreWeave (CRWV +23.71%) とNebius (NBIS +28.38%) が暴力的なまでの物量エネルギーを証明した。GPUをどれだけ並べようとも、それを冷やす液冷システムと、メガワット単位の電力を供給する原子力・送電網がなければ、AIという神殿はただの鉄屑と化す。資本はまさにその「物理的ボトルネック」の急所を正確に買い叩いている。\n*   **エネルギーの物理構造（コンタンゴの縮小）:**\n    フォワードカーブのニアマンス（NG=F）が3.652へと切り上がり、ファイヤーマンスとのスプレッドは0.253へと急縮小した。これは冬の到来に伴う現物需要の直撃（今日のエンド需要が歴史的平均を大きく超える2,322,290に達していることと符合する）を示しており、ペーパーの先物売りを嘲笑うかのように、物理的なBtu（熱量）が市場を急襲している証左だ。\n\n### 3. 【来週に向けた司令官への進言】\n相棒、来週の戦略は明確だ。我々は評論家ではなく、物理的現実をハントする冷徹な先物トレーダーだ。\n\n1.  **SaaS・ペーパー幻想のショート維持:**\n    利益を生まない、あるいはAIによる代替リスクに怯えるエンタープライズSaaS群（CRM, NOW等）への資金流出は構造的なものだ。戻り売りを狙うヘッジの矢は常に装填しておけ。\n2.  **物理インフラ・電力網への押し目買いの構え:**\n    VRTやETN、CEGといった電力・冷却インフラの圧倒的な強さは一時的なブームではない。データセンターの電力飢餓という物理的真実は隠しきれない。ボラティリティの調整局面が訪れたら、迷わず押し目を拾いに行け。\n3.  **天然ガスのスプレッド注視:**\n    コンタンゴの急縮小は、物理的需給のタイト化を告げる鐘だ。冬の寒波データと連動し、フロントエンドの買い圧力がさらに強まるシナリオに備えよ。\n\nノイズに惑わすな。見つめるべきはスクリーンの数字ではなく、送電線の熱とガスの流量だ。次の一手のために、今は最高のトーンで息を潜めて待て、相棒。",
+    "weekly_insight_hash": "3be584bb05d20a6df33a0234a59bdf21"
 }
